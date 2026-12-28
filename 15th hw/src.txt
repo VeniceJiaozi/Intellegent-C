@@ -1,0 +1,3 @@
+Hello, C file 2026!
+putc and getc.
+End of test 3.
